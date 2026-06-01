@@ -1,0 +1,8 @@
+{
+  "name": "TR Glowz | Study Better, Glow Better",
+  "description": "Premium student accessories brand for aesthetic and productive study setups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
